@@ -102,7 +102,7 @@ pip install -r requirements.txt
 
 ### 4. Open the final model notebook
 
-Open `03_Final_model (2).ipynb` using Jupyter Notebook or JupyterLab.
+Open `03_Final_model (2) (1).ipynb` using Jupyter Notebook or JupyterLab.
 
 ### 5. Run the application
 
