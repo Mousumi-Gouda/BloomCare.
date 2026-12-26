@@ -6,6 +6,14 @@ BloomCare is an educational machine learning project that demonstrates how machi
 
 The project combines data preprocessing, exploratory data analysis, machine learning experimentation, model evaluation, and an interactive Gradio application.
 
+## 🌐 Live Demo
+
+Explore BloomCare here:
+
+https://bloomcare-public-demo.onrender.com
+
+Note: This is an educational demonstration using preloaded sample data only. It is not intended for medical diagnosis.
+
 ## 🎯 Project Objectives
 
 - Explore and understand breast cancer diagnostic data.
