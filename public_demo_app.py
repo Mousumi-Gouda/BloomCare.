@@ -1,17 +1,21 @@
 """
-BloomCare Public Educational Demo
----------------------------------
-A separate, sample-only Gradio application.
-It does not accept uploads, manual feature entry, accounts, or personal data.
+BloomCare - Public Educational Demo
+-----------------------------------
 
-Keep this file beside:
+A simplified educational demo of the BloomCare
+Breast Cancer Detection using Machine Learning project.
+
+This version uses preloaded sample data only and does not
+accept user uploads, manual feature entry, or personal data.
+
+Required files:
 - breast_cancer_svm_pipeline.joblib
-- feature_names.json (optional; feature names are also defined below)
+- feature_names.json
 
 Run locally:
     python public_demo_app.py
 
-Render start command:
+Deployment:
     python public_demo_app.py
 """
 
