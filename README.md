@@ -135,3 +135,19 @@ Always consult qualified healthcare professionals for medical advice and diagnos
 ---
 
 *Where Data Meets Care, and Innovation Meets Hope.* 🌸
+
+---
+
+## 📸 Application Screenshots
+
+### 1. Landing Page
+![BloomCare Landing Page](screenshots/landing-page.png)
+
+### 2. Home Page
+![BloomCare Home Page](screenshots/home-page.png)
+
+### 3. ML Assessment – CSV Upload & Prediction
+![BloomCare CSV Prediction](screenshots/csv-prediction.png)
+
+### 4. Manual Feature Entry
+![BloomCare Manual Entry](screenshots/manual-entry.png)
