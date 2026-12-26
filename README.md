@@ -134,10 +134,6 @@ Always consult qualified healthcare professionals for medical advice and diagnos
 
 ---
 
-*Where Data Meets Care, and Innovation Meets Hope.* 🌸
-
----
-
 ## 📸 Application Screenshots
 
 ### 1. Landing Page
