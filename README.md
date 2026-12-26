@@ -144,14 +144,26 @@ Always consult qualified healthcare professionals for medical advice and diagnos
 
 ## 📸 Application Screenshots
 
-### 1. Landing Page
+### Original Application Screenshots
+#### 1. Landing Page
 ![BloomCare Landing Page](screenshots/landing-page.png)
 
-### 2. Home Page
+#### 2. Home Page
 ![BloomCare Home Page](screenshots/home-page.png)
 
-### 3. ML Assessment – CSV Upload & Prediction
+#### 3. ML Assessment – CSV Upload & Prediction
 ![BloomCare CSV Prediction](screenshots/csv-prediction.png)
 
-### 4. Manual Feature Entry
+#### 4. Manual Feature Entry
 ![BloomCare Manual Entry](screenshots/manual-entry.png)
+
+### Live Public Demo 
+BloomCare is also available as a deployed public educational demonstration.
+#### 1. BloomCare Home Page
+![BloomCare Home Page](screenshots/live-homepage.png)
+
+#### 2. Preloaded Sample Dataset and Prediction Result
+![BloomCare Preloaded Sample Dataset and Prediction Result](screenshots/live-prediction.png)
+
+#### 3. Model Information and Educational & Medical Disclaimer
+![BloomCare Model Information and Educational & Medical Disclaimer](screenshots/live-model-disclaimer.png)
